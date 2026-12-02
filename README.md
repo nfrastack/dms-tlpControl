@@ -2,7 +2,7 @@
 
 ## About
 
-TLP Control is a DankMaterialShell (DMS) plugin for laptops running [TLP](https://linrunner.de/tlp/). It surfaces battery state, charge thresholds, health, and live discharge rate on a configurable bar pill, and adds a Control Center detail panel for runtime overrides TLP mode (force AC/BAT/auto), platform profile, energy performance preference (EPP), per-battery start/stop charge thresholds, and "full charge once". It is meant to replace existing Battery bars.
+TLP Control is a Dux Shell (DMS) plugin for laptops running [TLP](https://linrunner.de/tlp/). It surfaces battery state, charge thresholds, health, and live discharge rate on a configurable bar pill, and adds a Control Center detail panel for runtime overrides TLP mode (force AC/BAT/auto), platform profile, energy performance preference (EPP), per-battery start/stop charge thresholds, and "full charge once". It is meant to replace existing Battery bars.
 
 ## Features
 
@@ -43,7 +43,7 @@ TLP Control is a DankMaterialShell (DMS) plugin for laptops running [TLP](https:
 
 ## Requirements
 
-- DankMaterialShell 1.5-beta or later
+- Dux Shell 1.5-beta or later
 - [TLP](https://linrunner.de/tlp/) installed and running
 - A laptop with at least one `/sys/class/power_supply/BAT*`
 - `coreutils` `tee` for the sudo write path
